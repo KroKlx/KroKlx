@@ -1,6 +1,5 @@
 <img width="1672" height="941" alt="quarto-lofi" src="https://github.com/user-attachments/assets/afbf0cb8-8562-4546-885f-1f143590dadb" />
 <div align="center">
-  <img src="./quarto-lofi.png" width="100%" alt="Quarto Lo-Fi roxo com chuva, lua e setup de programação" />
 
   <h1>☾ slowly, but surely.</h1>
   <p><i>Aprendendo com calma, construindo aos poucos.</i></p>
